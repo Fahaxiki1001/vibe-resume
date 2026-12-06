@@ -1,0 +1,21 @@
+node_modules/
+tmp/
+export/*
+!export/vibe-resume-classic-A4.pdf
+!export/vibe-resume-classic-A3.pdf
+/output/
+/private/
+/release/
+# Local personal resumes; reusable public templates live in templates/.
+/*-resume.html
+/*-resume.css
+/assets/*-avatar.*
+/assets/polyu-logo-cropped.png
+/assets/ntu-logo.svg
+/assets/njtech-emblem.svg
+/assets/logos/baidu.svg
+/assets/logos/hailuo.svg
+__pycache__/
+*.pyc
+.DS_Store
+.env

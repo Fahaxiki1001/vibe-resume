@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 232">
+  <path fill="#eaf1f8" d="M0 0h188v232H0z"/>
+  <circle cx="94" cy="76" r="33" fill="#a5b6ca"/>
+  <path d="M31 188v-23a63 63 0 0 1 126 0v23" fill="#a5b6ca"/>
+  <text x="94" y="216" text-anchor="middle" fill="#536981" font-family="sans-serif" font-size="18">证件照占位</text>
+</svg>

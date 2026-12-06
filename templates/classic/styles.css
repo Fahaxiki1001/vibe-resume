@@ -1,0 +1,106 @@
+/* Shared resume style. Paper size and typography are configured separately. */
+:root {
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --blue: #1768e5;
+  --navy: #173a86;
+  --ink: #171717;
+  --line: #2f7df0;
+  --page-padding-x: 38px;
+  --page-padding-y: 30px;
+  --body-size: 14px;
+  --body-leading: 1.4;
+  --section-size: 20px;
+  --heading-size: 15px;
+  --section-gap: 12px;
+  --item-gap: 5px;
+  --header-height: 104px;
+  --header-gap: 12px;
+  --name-size: 30px;
+  --contact-size: 13px;
+  --emblem-width: 175px;
+  --emblem-height: 78px;
+  --photo-width: 82px;
+  --photo-height: 102px;
+  --header-side: 185px;
+  --role-columns: minmax(0, 1.5fr) minmax(0, .7fr) minmax(0, 1fr) 16ch;
+  --company-logo-size: 28px;
+  --education-columns: minmax(0, 1.15fr) minmax(0, 1.35fr) minmax(0, .65fr) 16ch;
+}
+:root[data-paper="A3"] {
+  --page-width: 297mm;
+  --page-height: 420mm;
+  --page-padding-x: 52px;
+  --page-padding-y: 38px;
+  --body-size: 17px;
+  --body-leading: 1.4;
+  --section-size: 24px;
+  --heading-size: 18px;
+  --section-gap: 16px;
+  --item-gap: 8px;
+  --header-height: 116px;
+  --header-gap: 16px;
+  --contact-size: 15.5px;
+  --emblem-width: 260px;
+  --emblem-height: 112px;
+  --photo-width: 94px;
+  --photo-height: 116px;
+  --header-side: 270px;
+  --company-logo-size: 34px;
+}
+:root[data-density="compact"] { --body-leading: 1.28; --section-gap: 10px; --item-gap: 4px; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #edf1f6; color: var(--ink); font-family: "Times New Roman", "STKaiti", "Kaiti SC", "KaiTi", serif; font-size: var(--body-size); line-height: var(--body-leading); }
+a { color: var(--blue); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; padding: 16px; font: 13px/1.5 "PingFang SC", sans-serif; }
+.toolbar a { background: #fff; border: 1px solid #cbd5e1; border-radius: 20px; color: #172033; padding: 6px 14px; text-decoration: none; }
+.resume-book { margin: 0 auto 36px; width: var(--page-width); }
+.resume-page { background: #fff; box-shadow: 0 16px 50px #0f172a24; height: var(--page-height); margin-bottom: 24px; overflow: hidden; padding: var(--page-padding-y) var(--page-padding-x); width: var(--page-width); }
+.profile-header { position: relative; min-height: var(--header-height); margin-bottom: var(--header-gap); text-align: center; }
+/* Fixed anchors: left SVG emblem, centered information, right ID photo. */
+.profile-school-logo-frame { position: absolute; left: 0; top: 0; width: var(--emblem-width); height: var(--emblem-height); overflow: hidden; }
+.profile-school-logo { display: block; width: 100%; height: 100%; object-fit: contain; object-position: left center; transform: translate(var(--emblem-offset-x, 0px), var(--emblem-offset-y, 0px)) scale(var(--emblem-scale, 1)); transform-origin: center; }
+.profile-id-photo { position: absolute; right: 0; top: 0; width: var(--photo-width); height: var(--photo-height); object-fit: cover; object-position: var(--photo-position, center top); }
+.profile-main { position: relative; margin: 0 var(--header-side); padding-top: 5px; min-width: 0; }
+.profile-header h1 { font-size: var(--name-size); font-weight: 700; letter-spacing: 1px; line-height: 1.1; margin: 0 0 10px; }
+.contact-row { display: flex; flex-wrap: wrap; justify-content: center; font-size: var(--contact-size); margin: 0; }
+.contact-row span { padding: 0 9px; overflow-wrap: anywhere; }
+.contact-row span + span { border-left: 1px solid #cbd5e1; }
+.headline { font-size: var(--contact-size); font-weight: 700; margin: 8px 0 0; }
+.continuation-header { color: var(--navy); font-weight: 700; border-bottom: 1px solid #cbd5e1; margin-bottom: 14px; padding-bottom: 8px; }
+.resume-section { margin-top: var(--section-gap); }
+.resume-section:first-of-type { margin-top: 0; }
+.resume-section h2 { color: var(--blue); font-size: var(--section-size); border-bottom: 2px solid var(--line); line-height: 1.12; margin: 0 0 7px; padding-bottom: 4px; }
+/* Identical tracks across rows: a shorter date must not shift preceding columns. */
+.education-section.has-education-detail { --education-columns: minmax(0, 1.15fr) minmax(0, 1.35fr) minmax(0, .65fr) minmax(0, .85fr) 16ch; }
+.education-row { display: grid; grid-template-columns: var(--education-columns); gap: 8px; align-items: baseline; line-height: 1.3; margin: 5px 0; }
+.education-row strong { color: var(--navy); }
+.education-row span, .education-row b { text-align: center; }
+.education-row time { text-align: left; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.role-card, .project-card { margin-top: 9px; }
+.role-heading { background: linear-gradient(90deg, #edf3ff, #f2fcfd); border-left: 4px solid #3c8cff; border-radius: 5px; display: grid; grid-template-columns: var(--role-columns); gap: 8px; align-items: center; min-height: 36px; padding: 5px 10px; font-size: var(--heading-size); line-height: 1.25; }
+.company-name { display: grid; grid-template-columns: var(--company-logo-size) minmax(0, 1fr); gap: 8px; align-items: center; min-width: 0; }
+.company-logo-slot { display: flex; align-items: center; justify-content: center; width: var(--company-logo-size); height: var(--company-logo-size); }
+.department { font-size: var(--contact-size); text-align: center; }
+.company-logo { display: block; width: 100%; height: 100%; object-fit: contain; }
+.role-heading b { font-size: var(--body-size); text-align: center; }
+.role-heading time { font-size: var(--contact-size); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.summary, .project-summary, .project-tech { margin: 7px 0 5px; text-align: justify; }
+.project-heading { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; color: var(--navy); font-size: var(--heading-size); line-height: 1.25; margin: 0 0 4px; }
+.project-heading time { color: var(--ink); font-size: var(--contact-size); flex-shrink: 0; }
+ul { margin: 5px 0 0; padding-left: 20px; }
+li { margin: var(--item-gap) 0; padding-left: 1px; text-align: justify; }
+li:last-child { margin-bottom: 0; }
+.bullet-label { color: #202938; }
+.role-heading > *, .education-row > * { min-width: 0; overflow-wrap: anywhere; }
+.summary, li, .project-summary, .project-tech { overflow-wrap: anywhere; }
+/* Narrow screens scroll the paper, preserving the export layout. */
+@media (max-width: 1150px) { .resume-book { margin-left: 12px; margin-right: 12px; } }
+@media print {
+  body { background: #fff; }
+  .toolbar { display: none; }
+  .resume-book { margin: 0; }
+  .resume-page { box-shadow: none; margin: 0; break-after: page; }
+  .resume-page:last-child { break-after: auto; }
+}

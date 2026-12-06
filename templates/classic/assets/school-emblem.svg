@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" fill="none">
+  <g stroke="#173a86" stroke-width="2.5">
+    <circle cx="47" cy="50" r="39"/><circle cx="47" cy="50" r="33"/>
+    <path d="M24 36c10-4 16-2 23 3 7-5 13-7 23-3v28c-10-4-16-2-23 3-7-5-13-7-23-3zM47 39v28M34 28h26"/>
+  </g>
+  <text x="100" y="47" fill="#173a86" font-family="serif" font-size="25" letter-spacing="3">示例大学</text>
+  <text x="101" y="70" fill="#173a86" font-family="serif" font-size="12" letter-spacing="1">EXAMPLE UNIVERSITY</text>
+</svg>

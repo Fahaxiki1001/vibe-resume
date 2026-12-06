@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN" data-template="classic" data-paper="A4" data-density="comfortable" data-export-width="793.7007874015749">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>林知远 - A4 简历</title><link rel="stylesheet" href="styles.css" /></head>
+<body>
+  <nav class="toolbar" aria-label="简历操作"><span>A4 · 1 页</span><a href="README.md">模板使用说明</a></nav>
+  <main class="resume-book" aria-label="林知远简历">
+    <article class="resume-page">
+<header class="profile-header" style="--emblem-scale:1;--emblem-offset-x:0px;--emblem-offset-y:0px;--photo-position:center top">
+    <div class="profile-school-logo-frame"><img class="profile-school-logo" src="assets/tsinghua.svg" alt="校徽 SVG" /></div>
+    <div class="profile-main"><h1>林知远</h1><p class="contact-row"><span>电话：138 0000 0000</span><span>邮箱：resume@example.com</span></p><p class="headline">AI 应用开发工程师｜后端开发工程师</p></div>
+    <img class="profile-id-photo" src="assets/demo-avatar.png" alt="林知远证件照" />
+  </header>
+<section class="resume-section education-section" id="education"><h2>教育背景</h2>
+<div class="education-row"><strong>清华大学</strong><span>计算机科学与技术</span><b>硕士</b><time>2025.09-至今</time></div>
+<div class="education-row"><strong>清华大学</strong><span>软件工程</span><b>本科</b><time>2021.09-2025.06</time></div>
+</section>
+<section class="resume-section experience-section" id="experience"><h2>实习经历</h2>
+<article class="role-card">
+        <div class="role-heading"><strong class="company-name"><span class="company-logo-slot"><img class="company-logo" src="assets/bytedance.svg" alt="字节跳动 Logo" /></span><span class="company-label">字节跳动</span></strong><span class="department">AI研发部</span><b>AI 应用研发实习生</b><time>2026.03-2026.08</time></div>
+        <p class="summary"><strong>工作职责：</strong>参与企业知识助手的后端开发，围绕知识检索、工具调用与结果评测完善应用链路，负责接口开发、日志追踪和集成测试。</p>
+        <ul><li><strong class="bullet-label">智能体开发：</strong>将文档检索、工单查询和结果汇总封装为独立工具，通过结构化参数校验与超时处理控制执行边界；记录每次调用的输入、状态和耗时，便于复现失败场景并定位问题。</li>
+<li><strong class="bullet-label">知识库检索：</strong>参与实现文档解析、分块、向量入库与混合召回，结合元数据过滤和重排序返回相关片段；在回答中保留来源标识，支持从生成内容追溯至原始文档。</li>
+<li><strong class="bullet-label">服务可靠性：</strong>为异步任务增加幂等校验、失败重试和状态查询接口，针对第三方工具不可用、返回结构异常等情况提供明确错误信息，并补充关键链路的集成验证。</li></ul>
+      </article>
+<article class="role-card">
+        <div class="role-heading"><strong class="company-name"><span class="company-logo-slot"><img class="company-logo" src="assets/tencent.svg" alt="腾讯 Logo" /></span><span class="company-label">腾讯</span></strong><span class="department">平台研发部</span><b>后端开发实习生</b><time>2025.07-2025.10</time></div>
+        
+        <ul><li><strong class="bullet-label">接口与数据：</strong>参与内部任务管理系统开发，完成任务检索、权限校验和操作记录接口；结合实际查询条件调整索引，并通过执行计划检查查询路径。</li>
+<li><strong class="bullet-label">工程协作：</strong>维护接口文档和本地启动说明，配合前端完成联调，为典型错误响应与边界条件编写测试，确保提交后的功能能够稳定复现。</li></ul>
+      </article>
+</section>
+<section class="resume-section projects-section" id="projects"><h2>项目经历</h2>
+<article class="project-card">
+        <h3 class="project-heading"><strong>个人知识库与智能问答助手</strong><time>2026.01-2026.03</time></h3>
+        <p class="project-summary"><strong>项目简介：</strong>面向课程资料与项目文档构建检索问答工具，支持文件上传、知识库管理、流式回答和引用查看。</p>
+        <p class="project-tech"><strong>技术栈：</strong>Python、FastAPI、PostgreSQL、Redis、Milvus、Vue 3</p>
+        <ul><li><strong class="bullet-label">检索链路：</strong>实现文件解析、增量索引与语义检索，将问题、召回片段和文档来源组织为统一上下文；针对答案缺少依据的情况提示信息不足，避免把无关片段拼接成结论。</li>
+<li><strong class="bullet-label">评测与交付：</strong>整理覆盖事实查询、多文档关联与无答案场景的样例集，记录检索命中、引用完整性和回答耗时；提供容器化运行配置与示例数据，支持从空环境复现完整流程。</li></ul>
+      </article>
+</section>
+<section class="resume-section list-section" id="skills"><h2>专业技能</h2>
+<ul><li><strong class="bullet-label">AI 应用：</strong>熟悉 Agent、RAG、结构化输出与工具调用，能够围绕具体需求构建检索、执行和评测流程。</li>
+<li><strong class="bullet-label">后端开发：</strong>熟悉 Python、Java、HTTP 接口设计、MySQL / PostgreSQL、Redis，具备异步任务和并发问题排查经验。</li>
+<li><strong class="bullet-label">工程实践：</strong>熟悉 Git、Linux、Docker 与自动化测试，能够编写运行文档并配合完成代码评审与跨端联调。</li></ul>
+</section>
+    </article>
+  </main>
+</body></html>

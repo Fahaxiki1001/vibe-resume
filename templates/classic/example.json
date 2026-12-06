@@ -1,0 +1,67 @@
+{
+  "density": "comfortable",
+  "profile": {
+    "name": "林知远",
+    "headline": "AI 应用开发工程师｜后端开发工程师",
+    "contacts": ["电话：138 0000 0000", "邮箱：resume@example.com"],
+    "emblem": { "A4": "assets/tsinghua.svg", "A3": "assets/pku.svg" },
+    "emblemAdjust": { "scale": 1, "x": 0, "y": 0 },
+    "photo": "assets/demo-avatar.png",
+    "photoPosition": "center top"
+  },
+  "pageBreaks": { "A4": [], "A3": [] },
+  "sections": [
+    {
+      "id": "education", "type": "education", "title": "教育背景",
+      "items": [
+        { "school": { "A4": "清华大学", "A3": "北京大学" }, "major": "计算机科学与技术", "degree": "硕士", "period": "2025.09-至今" },
+        { "school": { "A4": "清华大学", "A3": "北京大学" }, "major": "软件工程", "degree": "本科", "period": "2021.09-2025.06" }
+      ]
+    },
+    {
+      "id": "experience", "type": "experience", "title": "实习经历",
+      "items": [
+        {
+          "logo": "assets/bytedance.svg",
+          "company": "字节跳动", "department": "AI研发部", "role": "AI 应用研发实习生", "period": "2026.03-2026.08",
+          "summary": "参与企业知识助手的后端开发，围绕知识检索、工具调用与结果评测完善应用链路，负责接口开发、日志追踪和集成测试。",
+          "bullets": [
+            { "label": "智能体开发", "text": "将文档检索、工单查询和结果汇总封装为独立工具，通过结构化参数校验与超时处理控制执行边界；记录每次调用的输入、状态和耗时，便于复现失败场景并定位问题。" },
+            { "label": "知识库检索", "text": "参与实现文档解析、分块、向量入库与混合召回，结合元数据过滤和重排序返回相关片段；在回答中保留来源标识，支持从生成内容追溯至原始文档。" },
+            { "label": "服务可靠性", "text": "为异步任务增加幂等校验、失败重试和状态查询接口，针对第三方工具不可用、返回结构异常等情况提供明确错误信息，并补充关键链路的集成验证。" }
+          ]
+        },
+        {
+          "logo": "assets/tencent.svg",
+          "company": "腾讯", "department": "平台研发部", "role": "后端开发实习生", "period": "2025.07-2025.10",
+          "bullets": [
+            { "label": "接口与数据", "text": "参与内部任务管理系统开发，完成任务检索、权限校验和操作记录接口；结合实际查询条件调整索引，并通过执行计划检查查询路径。" },
+            { "label": "工程协作", "text": "维护接口文档和本地启动说明，配合前端完成联调，为典型错误响应与边界条件编写测试，确保提交后的功能能够稳定复现。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects", "type": "projects", "title": "项目经历",
+      "items": [
+        {
+          "name": "个人知识库与智能问答助手", "period": "2026.01-2026.03",
+          "summary": "面向课程资料与项目文档构建检索问答工具，支持文件上传、知识库管理、流式回答和引用查看。",
+          "stack": "Python、FastAPI、PostgreSQL、Redis、Milvus、Vue 3",
+          "bullets": [
+            { "label": "检索链路", "text": "实现文件解析、增量索引与语义检索，将问题、召回片段和文档来源组织为统一上下文；针对答案缺少依据的情况提示信息不足，避免把无关片段拼接成结论。" },
+            { "label": "评测与交付", "text": "整理覆盖事实查询、多文档关联与无答案场景的样例集，记录检索命中、引用完整性和回答耗时；提供容器化运行配置与示例数据，支持从空环境复现完整流程。" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills", "type": "list", "title": "专业技能",
+      "items": [
+        { "label": "AI 应用", "text": "熟悉 Agent、RAG、结构化输出与工具调用，能够围绕具体需求构建检索、执行和评测流程。" },
+        { "label": "后端开发", "text": "熟悉 Python、Java、HTTP 接口设计、MySQL / PostgreSQL、Redis，具备异步任务和并发问题排查经验。" },
+        { "label": "工程实践", "text": "熟悉 Git、Linux、Docker 与自动化测试，能够编写运行文档并配合完成代码评审与跨端联调。" }
+      ]
+    }
+  ]
+}
