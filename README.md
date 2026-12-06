@@ -1,7 +1,4 @@
 # VibeResume · Vibe 简历
-
-由 [fahaxiki](https://github.com/Fahaxiki1001) 维护。
-
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](package.json)
 [![HTML to PDF](https://img.shields.io/badge/HTML_to_PDF-Chromium-2563eb)](scripts/export-pdf.mjs)
@@ -157,29 +154,6 @@ A4 优先一页；放不下时先给出精简建议，不要编造经历或自�
 
 后续可以继续要求调整章节顺序、修改岗位表达、替换素材或微调排版。Classic 的内容修改应保存在 JSON 中，再重新生成 HTML；直接修改生成的 HTML 会在下次生成时被覆盖。
 
-## 常见问题
-
-**找不到 Chrome / Chromium**
-
-先安装浏览器，或通过 `CHROME_PATH` 指定可执行文件。例如在 macOS / Linux shell 中：
-
-~~~bash
-CHROME_PATH=/path/to/chrome npm run demo:classic:a4
-~~~
-
-**PDF 缺少正文文字，或浏览器在受限环境中无法启动**
-
-优先选择与项目 Playwright 版本匹配的 Chromium；如曾设置 `CHROME_PATH`，检查它是否指向了其他浏览器版本。导出器会检查文字绘制指令，发现异常时删除无效 PDF 并报错。浏览器权限错误需要在允许启动浏览器的本机终端或执行环境中处理。
-
-**换一台电脑后字体或换行不同**
-
-Classic 中文优先使用系统楷体，英文使用 Times New Roman。字体可用性会影响字形、换行和内容高度；跨系统使用时，需要安装可授权使用的字体或修改 CSS 字体栈，并重新检查 PDF。目前示例在 macOS 上完成导出和视觉检查。
-
-**照片或 Logo 没显示**
-
-检查 JSON 中的本地路径、文件名大小写，以及复制 JSON 后素材路径是否仍正确。校徽、公司 Logo 推荐使用 SVG；公司 Logo 保持透明与原始比例。真实品牌素材可以来自自己核实并下载的公司官方品牌库或 [Iconfont](https://www.iconfont.cn/)；AI 产品图标可参考 [LobeHub Icons](https://lobehub.com/icons)。
-
-**能否只把 HTML 发给别人**
 
 HTML 依赖公共 CSS 和本地素材，分享源文件时需一起保留相关文件。导出的 PDF 可以独立分享。
 
